@@ -86,16 +86,16 @@ RF5.2 O sistema deve permitir as seguintes funções:
 **RF5 – Cadastrar funcionário da Secretaria Executiva**
 
 RF5.1 Eu como Administrador Secretaria Executiva desejo cadastrar um funcionário no sistema com os seguintes dados:
-•	Nome 
-•	Sobrenome
-•	CPF
-•	Data de nascimento
-•	Matrícula
-•	Cargo
-•	Perfil de acesso
-•	E-mail
-•	Telefone Celular
-•	Ramal
+*       Nome 
+* 	Sobrenome
+* 	CPF
+* 	Data de nascimento
+* 	Matrícula
+* 	Cargo
+* 	Perfil de acesso
+* 	E-mail
+* 	Telefone Celular
+* 	Ramal
 RF5.2 Após logar no sistema, o usuário deve ser redirecionado para a página inicial do Sistema e ao clicar em Secretaria Executiva o sistema deve exibir no menu o botão “Cadastrar secretário(a) executivo(a)”.
 RF5.3 Ao clicar em “Cadastrar secretário(a) executivo(a)”, o usuário será redirecionado para a tela de preenchimento de informações.
 RF5.4 O sistema deve validar os campos da seguinte forma:
