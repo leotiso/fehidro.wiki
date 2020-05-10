@@ -3,18 +3,18 @@
 **RF1 – Cadastrar perfil de Administrador Secretaria Executiva**
 
 RF1.1 Os desenvolvedores do sistema devem cadastrar diretamente no Banco de Dados o seguinte usuário no sistema:
-•	Nome:
-•	Sobrenome:
-•	CPF:
-•	Data de nascimento:
-•	Matrícula:
-•	Cargo: 
-•	Perfil de acesso: Administrador Secretaria Executiva
-•	Telefone Celular
-•	Ramal
-•	E-mail
-•	Login
-•	Senha
+* •	Nome:
+* •	Sobrenome:
+* •	CPF:
+* •	Data de nascimento:
+* •	Matrícula:
+* •	Cargo: 
+* •	Perfil de acesso: Administrador Secretaria Executiva
+* •	Telefone Celular
+* •	Ramal
+* •	E-mail
+* •	Login
+* •	Senha
 
 **RF2 – Perfil de acesso Administrador Secretaria Executiva**
 
