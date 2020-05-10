@@ -73,8 +73,7 @@ RF3.2 O sistema deve permitir as seguintes funções:
 **RF4 – Perfil de acesso Avaliador Titular**
 
 RF4.1 Exibir os módulos do sistema de acordo com as permissões atreladas ao perfil de acesso do usuário autenticado.
-RF4.2 O sistema deve permitir as seguintes funções:
-	* Alterar dados cadastrais 
+*        Alterar dados cadastrais 
 
 **RF5 – Perfil de acesso Avaliador Suplente**
 
