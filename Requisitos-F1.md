@@ -3,84 +3,84 @@
 **RF1 – Cadastrar perfil de Administrador Secretaria Executiva**
 
 RF1.1 Os desenvolvedores do sistema devem cadastrar diretamente no Banco de Dados o seguinte usuário no sistema:
-* •	Nome:
-* •	Sobrenome:
-* •	CPF:
-* •	Data de nascimento:
-* •	Matrícula:
-* •	Cargo: 
-* •	Perfil de acesso: Administrador Secretaria Executiva
-* •	Telefone Celular
-* •	Ramal
-* •	E-mail
-* •	Login
-* •	Senha
+* 	Nome:
+* 	Sobrenome:
+* 	CPF:
+* 	Data de nascimento:
+* 	Matrícula:
+* 	Cargo: 
+* 	Perfil de acesso: Administrador Secretaria Executiva
+* 	Telefone Celular
+* 	Ramal
+* 	E-mail
+* 	Login
+* 	Senha
 
 **RF2 – Perfil de acesso Administrador Secretaria Executiva**
 
 RF2.1 Exibir os módulos do sistema de acordo com as permissões atreladas ao perfil de acesso do usuário autenticado.
 RF2.2 O sistema deve permitir as seguintes funções:
-•	Cadastrar funcionário da secretaria executiva
-•	Pesquisar funcionário da secretaria executiva
-•	Alterar permissão do funcionário da secretaria executiva
-•	Exibir funcionário da secretaria executiva
-•	Inativar funcionário da secretaria executiva
-•	Reativar funcionário da secretaria executiva
-•	Cadastrar deliberação
-•	Pesquisar deliberação
-•	Alterar deliberação
-•	Exibir deliberação
-•	Cadastrar avaliador CT-PG
-•	Pesquisar avaliador CT-PG
-•	Exibir avaliador
-•	Alterar permissão do avaliador CT-PG
-•	Inativar avaliador CT-PG
-•	Reativar avaliador CT-PG
-•	Cadastrar critério de avaliação por nível
-•	Consultar critério de avaliação por nível
-•	Alterar critério de avaliação por nível
-•	Cadastrar PDC
-•	Pesquisar PDC
-•	Alterar PDC
-•	Cadastrar proposta 
-•	Pesquisar proposta 
-•	Alterar proposta 
+* 	Cadastrar funcionário da secretaria executiva
+* 	Pesquisar funcionário da secretaria executiva
+* 	Alterar permissão do funcionário da secretaria executiva
+* 	Exibir funcionário da secretaria executiva
+* 	Inativar funcionário da secretaria executiva
+* 	Reativar funcionário da secretaria executiva
+* 	Cadastrar deliberação
+* 	Pesquisar deliberação
+* 	Alterar deliberação
+* 	Exibir deliberação
+* 	Cadastrar avaliador CT-PG
+* 	Pesquisar avaliador CT-PG
+* 	Exibir avaliador
+* 	Alterar permissão do avaliador CT-PG
+* 	Inativar avaliador CT-PG
+* 	Reativar avaliador CT-PG
+* 	Cadastrar critério de avaliação por nível
+* 	Consultar critério de avaliação por nível
+* 	Alterar critério de avaliação por nível
+* 	Cadastrar PDC
+* 	Pesquisar PDC
+* 	Alterar PDC
+* 	Cadastrar proposta 
+* 	Pesquisar proposta 
+* 	Alterar proposta 
 
 **RF3 – Perfil de acesso Secretaria(o) Executiva(o)**
 
 RF3.1 Exibir os módulos do sistema de acordo com as permissões atreladas ao perfil de acesso do usuário autenticado.
 RF3.2 O sistema deve permitir as seguintes funções:
-•	Cadastrar deliberação
-•	Pesquisar deliberação
-•	Alterar deliberação
-•	Exibir deliberação
-•	Cadastrar avaliador CT-PG
-•	Pesquisar avaliador CT-PG
-•	Exibir avaliador
-•	Alterar permissão do avaliador CT-PG
-•	Inativar avaliador CT-PG
-•	Reativar avaliador CT-PG
-•	Cadastrar critério de avaliação por nível
-•	Consultar critério de avaliação por nível
-•	Alterar critério de avaliação por nível
-•	Cadastrar PDC
-•	Pesquisar PDC
-•	Alterar PDC
-•	Cadastrar proposta 
-•	Pesquisar proposta 
-•	Alterar proposta 
+* 	Cadastrar deliberação
+* 	Pesquisar deliberação
+* 	Alterar deliberação
+* 	Exibir deliberação
+* 	Cadastrar avaliador CT-PG
+* 	Pesquisar avaliador CT-PG
+* 	Exibir avaliador
+* 	Alterar permissão do avaliador CT-PG
+* 	Inativar avaliador CT-PG
+* 	Reativar avaliador CT-PG
+* 	Cadastrar critério de avaliação por nível
+* 	Consultar critério de avaliação por nível
+* 	Alterar critério de avaliação por nível
+* 	Cadastrar PDC
+* 	Pesquisar PDC
+* 	Alterar PDC
+* 	Cadastrar proposta 
+* 	Pesquisar proposta 
+* 	Alterar proposta 
 
 **RF4 – Perfil de acesso Avaliador Titular**
 
 RF4.1 Exibir os módulos do sistema de acordo com as permissões atreladas ao perfil de acesso do usuário autenticado.
 RF4.2 O sistema deve permitir as seguintes funções:
-•	Alterar dados cadastrais 
+	* Alterar dados cadastrais 
 
 **RF5 – Perfil de acesso Avaliador Suplente**
 
 RF5.1 Exibir os módulos do sistema de acordo com as permissões atreladas ao perfil de acesso do usuário autenticado.
 RF5.2 O sistema deve permitir as seguintes funções:
-•	Alterar dados cadastrais 
+* 	Alterar dados cadastrais 
 
 
 **RF5 – Cadastrar funcionário da Secretaria Executiva**
