@@ -19,6 +19,7 @@ RF1.1 Os desenvolvedores do sistema devem cadastrar diretamente no Banco de Dado
 **RF2 – Perfil de acesso Administrador Secretaria Executiva**
 
 RF2.1 Exibir os módulos do sistema de acordo com as permissões atreladas ao perfil de acesso do usuário autenticado.
+
 RF2.2 O sistema deve permitir as seguintes funções:
 * 	Cadastrar funcionário da secretaria executiva
 * 	Pesquisar funcionário da secretaria executiva
