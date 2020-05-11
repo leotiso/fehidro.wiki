@@ -884,14 +884,14 @@ RF26.14 Se o usuário não quiser alterar, deve clicar no botão Cancelar e a al
 
 RF27.1 Eu como Secretaria Executiva desejo cadastrar uma proposta no sistema com os seguintes dados:
 
-**Nome do Proponente**
-**CNPJ**
-**Nome do Projeto**
-**Tipo de proponente**
-**Termo de Referência**
-**Cronograma Físico Financeiro**
-**Planilha de Orçamento**
-**Ficha Resumo**
+* Nome do Proponente
+* CNPJ
+* Nome do Projeto
+* Tipo de proponente
+* Termo de Referência
+* Cronograma Físico Financeiro
+* Planilha de Orçamento
+* Ficha Resumo
 
 RF27.2 Após logar no sistema, o usuário deve ser redirecionado para a página inicial do Sistema e ao clicar em “Secretaria Executiva” o sistema deve exibir no menu o botão “Cadastrar proposta”.
 
@@ -900,6 +900,7 @@ RF27.3 Ao clicar em “Cadastrar proposta”, o usuário será redirecionado par
 RF27.4 O sistema deve validar os campos da seguinte forma:
 
 RF27.4.1. Nome do Proponente: Campo somente letras com limite máximo de 100 caracteres, preenchimento obrigatório.
+
 R27.4.2 CNPJ: Campo somente números, com validação e exibição de máscara para CNPJ, preenchimento obrigatório.
 
 R27.4.3 Nome do Projeto: Campo somente letras com limite máximo de 100 caracteres, preenchimento obrigatório.
@@ -960,7 +961,7 @@ RF28.10 Após o usuário digitar o valor em um dos campos do RF28.7,  e clicar e
 
 RF28.11 O sistema deve exibir o botão “Limpar filtro” para retornar à exibição de todas as propostas.
 
-**RF29 – Alterar proposta **
+**RF29 – Alterar proposta**
 
 RF29.1 Eu como Secretaria Executiva desejo alterar uma proposta cadastrada no sistema quando por um lapso eu anexar um arquivo que não pertence a proposta ou algum texto em divergência.
 
