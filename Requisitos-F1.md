@@ -13,6 +13,7 @@ RF1.1 Os desenvolvedores do sistema devem cadastrar diretamente no Banco de Dado
 * E-mail
 * Login
 * Senha
+
 **RF2 – Perfil de acesso Administrador Secretaria Executiva**
 
 RF2.1 Exibir os módulos do sistema de acordo com as permissões atreladas ao perfil de acesso do usuário autenticado.
