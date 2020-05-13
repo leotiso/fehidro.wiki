@@ -1,4 +1,4 @@
-# **Requisitos não funcionais**
+# **Requisitos Funcionais**
 RF1 – Cadastrar perfil de Administrador Secretaria Executiva
 RF1.1 Os desenvolvedores do sistema devem cadastrar diretamente no Banco de Dados o seguinte usuário no sistema:
 * Nome:
@@ -1026,7 +1026,7 @@ R30.7 Após o usuário digitar os novos valores ele deve clicar em Salvar para e
 
 RF30.18 Se o usuário não quiser alterar, deve clicar no botão Cancelar e a alteração não será feita, sendo redirecionado para a página anterior.
  
-# **Requisitos não funcionais**
+# **Requisitos Não Funcionais**
 
 RNF01 O sistema deve ser compatível com os navegadores Google Chrome e Mozila Firefox.
 
