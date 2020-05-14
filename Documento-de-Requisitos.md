@@ -367,6 +367,7 @@ RF15.1 Eu como Secretaria Executiva desejo cadastrar um avaliador CT-PG no siste
 * Data de nascimento
 * Telefone Celular
 * Perfil de acesso
+* Instituição
 * E-mail
 * Data do início do mandato
 
@@ -388,9 +389,11 @@ RF15.4.5 Telefone Celular: Campo somente números com tamanho de 11 caracteres, 
 
 RF15.4.6 Perfil de acesso: Exibir para o usuário em forma de lista as opções: Avaliador Titular; Avaliador Suplente; Avaliador Externo, exigir preenchimento obrigatório de no mínimo e no máximo um perfil.
 
-RF15.4.7 E-mail: Campo com letras e números, verificação para saber se o e-mail digitado está  no padrão correto, exigir preenchimento obrigatório.
+RF15.4.7 Instituição: Exibir para o usuário em forma de lista as opções: Sociedade Civil, Municipal, Estadual, exigir preenchimento obrigatório de no mínimo e no máximo um perfil.
 
-RF15.4.8 Data do Início do Mandato: Campo no formato dd/mm/yyyy com exibição de máscara e validar para ser aceito somente números, preenchimento obrigatório.
+RF15.4.8 E-mail: Campo com letras e números, verificação para saber se o e-mail digitado está  no padrão correto, exigir preenchimento obrigatório.
+
+RF15.4.9 Data do Início do Mandato: Campo no formato dd/mm/yyyy com exibição de máscara e validar para ser aceito somente números, preenchimento obrigatório.
 
 RF15.5 Quando o usuário clicar em Cadastrar após inserir todas as informações obrigatórias, o sistema deve exibir a mensagem “Avaliador efetuado com sucesso, as informações de login e senha serão enviadas para o e-mail informado”.
 
@@ -425,7 +428,7 @@ RF16.4.4 Perfil de Acesso - O sistema deve exibir os valores Avaliador Titular; 
 
 RF16.5 Nenhum dos campos de filtro deve aceitar valores em branco.
 
-RF16.6 O sistema deve retornar as informações Nome, Sobrenome, CPF, Data de nascimento, Telefone Celular, Perfil de acesso, E-mail, de acordo com o filtro selecionado e exibi-las na tela.
+RF16.6 O sistema deve retornar as informações Nome, Sobrenome, CPF, Data de nascimento, Telefone Celular, Perfil de acesso, Instituição, E-mail, de acordo com o filtro selecionado e exibi-las na tela.
 
 RF16.7 O sistema deve permitir classificar de A-Z por nome.
 
@@ -435,22 +438,13 @@ RF16.8 O sistema deve permitir classificar de Z-A por nome.
 
 RF17.1 Eu como Secretaria Executiva desejo ver em tela todas os avaliadores da CT-PG.
 
-RF17.2 Eu como Secretaria Executiva desejo ver os seguintes campos:
+RF17.2 Após o usuário estar logado, o sistema deve exibir o botão “Avaliador CT-PG”.
 
-* Nome Completo
-* CPF
-* E-mail
-* Perfil de Acesso
+RF17.3 Após o usuário clicar em “Avaliador CT-PG” deve exibir o botão “Listar todos os avaliadores”.
 
-RF17.3 Após o usuário estar logado, o sistema deve exibir o botão “Avaliador CT-PG”.
+RF17.4 O sistema deve permitir classificar de A-Z por nome.
 
-RF17.4 Após o usuário clicar em “Avaliador CT-PG” deve exibir o botão “Listar todos os avaliadores”.
-
-RF17.5 O campo nome completo deve ser exibido mesclando os campos Nome e Sobrenome cadastrados.
-
-RF17.6 O sistema deve permitir classificar de A-Z por nome.
-
-RF17.7 O sistema deve permitir classificar de Z-A por nome.
+RF17.5 O sistema deve permitir classificar de Z-A por nome.
 
 **RF18 – Alterar permissão do avaliador CT-PG**
 
@@ -467,15 +461,17 @@ RF18.3 Após o usuário estar logado, o sistema deve exibir o botão “Avaliado
 
 RF18.4 Após o usuário clicar em “Avaliador CT-PG” deve exibir no menu o botão “Pesquisar avaliador”.
 
-RF18.5 Após retornar a informação de acordo com o filtro da pesquisa, o sistema deve habilitar o campo Perfil de Acesso do usuário pesquisado.
+RF18.5 Após retornar a informação de acordo com o filtro da pesquisa, o sistema deve habilitar os campos Perfil de Acesso e Instituição do usuário pesquisado.
 
 RF18.6 O sistema deve exibir os perfis Avaliador Titular, Avaliador Suplente e Avaliador Externo e carregá-los em uma lista.
 
-R18.7 O usuário deve escolher um perfil diferente do que o avaliador está atrelado.
+RF18.7 O sistema deve exibir as Instituições Sociedade Civil, Municipal, Estadual e carregá-las em uma lista.
 
-R18.8 Após o usuário escolher um perfil ele deve clicar em Salvar para efetivar as alterações.
+R18.8 O usuário deve escolher um perfil ou uma instituição diferente do que o avaliador está atrelado.
 
-R18.9 Se o usuário não quiser alterar, deve clicar no botão Cancelar e a alteração não será feita, sendo redirecionado para a página anterior.
+R18.9 Após o usuário escolher um perfil ou uma instituição ele deve clicar em Salvar para efetivar as alterações.
+
+R18.10 Se o usuário não quiser alterar, deve clicar no botão Cancelar e a alteração não será feita, sendo redirecionado para a página anterior.
 
 **RF19 – Inativar avaliador CT-PG**
 
