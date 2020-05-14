@@ -6,8 +6,6 @@ RF1.1 Os desenvolvedores do sistema devem cadastrar diretamente no Banco de Dado
 * Sobrenome:
 * CPF:
 * Data de nascimento:
-* Matrícula:
-* Cargo: 
 * Perfil de acesso: Administrador Secretaria Executiva
 * Telefone Celular
 * E-mail
