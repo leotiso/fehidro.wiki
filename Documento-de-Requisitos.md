@@ -9,7 +9,6 @@ RF1.1 Os desenvolvedores do sistema devem cadastrar diretamente no Banco de Dado
 * Cargo: 
 * Perfil de acesso: Administrador Secretaria Executiva
 * Telefone Celular
-* Ramal
 * E-mail
 * Login
 * Senha
@@ -95,13 +94,10 @@ RF5.1 Eu como Administrador Secretaria Executiva desejo cadastrar um funcionári
 * Nome 
 * Sobrenome
 * CPF
-* Data de nascimento
-* Matrícula
-* Cargo
 * Perfil de acesso
 * E-mail
 * Telefone Celular
-* Ramal
+
 
 RF5.2 Após logar no sistema, o usuário deve ser redirecionado para a página inicial do Sistema e ao clicar em Secretaria Executiva o sistema deve exibir no menu o botão “Cadastrar secretário(a) executivo(a)”.
 
@@ -117,17 +113,11 @@ RF5.4.3 CPF: Campo com somente números e validação de 11 dígitos e verificar
 
 RF5.4.4 Data de nascimento: Campo no formato dd/mm/yyyy com exibição de máscara e validar para ser aceito somente números, preenchimento obrigatório.
 
-RF5.4.5 Matrícula: Campo com letras e números com limite máximo de 15 caracteres, preenchimento obrigatório.
+RF5.4.5 Perfil de acesso: Exibir para o usuário em forma de lista as duas opções: Secretária(o) Executiva(o) ou Administrador Secretaria Executiva, exigir preenchimento obrigatório de no mínimo um e no máximo um perfil.
 
-RF5.4.6 Cargo: Exibir para o usuário uma lista selecionável com os cargos da secretaria executiva, preenchimento obrigatório.
+RF5.4.6 E-mail: Campo com letras e números, verificação para saber se o e-mail digitado está  no padrão correto, exigir preenchimento obrigatório.
 
-RF5.4.7 Perfil de acesso: Exibir para o usuário em forma de lista as duas opções: Secretária(o) Executiva(o) ou Administrador Secretaria Executiva, exigir preenchimento obrigatório de no mínimo um e no máximo um perfil.
-
-RF5.4.8 E-mail: Campo com letras e números, verificação para saber se o e-mail digitado está  no padrão correto, exigir preenchimento obrigatório.
-
-RF5.4.9 Telefone Celular: Campo somente números com tamanho de 11 caracteres, com formatação de máscara (XX) XXXXX-XXXX, exigir preenchimento obrigatório.
-
-RF5.4.10 Ramal: Campo somente números com tamanho de 10 caracteres, com formatação de máscara (XX) XXXX-XXXX, preenchimento opcional.
+RF5.4.7 Telefone Celular: Campo somente números com tamanho de 11 caracteres, com formatação de máscara (XX) XXXXX-XXXX, exigir preenchimento obrigatório.
 
 RF5.5 Quando o usuário clicar em Cadastrar após inserir todas as informações obrigatórias, o sistema deve exibir a mensagem “Cadastro efetuado com sucesso, as informações de login e senha serão enviadas para o e-mail informado”.
 
@@ -144,7 +134,6 @@ RF6.1 Eu como Administrador Secretaria Executiva desejo pesquisar um funcionári
 * Nome
 * Sobrenome
 * CPF
-* Matrícula
 * Perfil de acesso
 
 RF6.2 Após o usuário estar logado, o sistema deve exibir o botão “Secretaria Executiva”.
@@ -159,9 +148,7 @@ RF6.4.2 Sobrenome - O usuário deve digitar no máximo 255 caracteres e somente 
 
 RF6.4.3 CPF – O usuário deve digitar apenas números e o sistema deve exibir a máscara para CPF.
 
-RF6.4.4 Matrícula – O usuário deve digitar no máximo até 15 caracteres.
-
-RF6.4.5 O Perfil de Acesso deve listar os perfis Administrador Secretaria Executiva ou Secretária(o) Executiva(o) e carregá-los em uma lista, o usuário deve selecionar no mínimo um e no máximo um. 
+RF6.4.4 O Perfil de Acesso deve listar os perfis Administrador Secretaria Executiva ou Secretária(o) Executiva(o) e carregá-los em uma lista, o usuário deve selecionar no mínimo um e no máximo um. 
 
 RF6.5 Nenhum dos campos de filtro deve aceitar valores em branco.
 
@@ -180,7 +167,6 @@ RF7.2 Eu como Administrador Secretaria Executiva desejo pesquisar um funcionári
 * Nome
 * Sobrenome
 * CPF
-* Matrícula
 * Perfil de acesso
 
 RF7.3 Após o usuário estar logado, o sistema deve exibir o botão “Secretaria Executiva”.
@@ -203,10 +189,10 @@ RF8.1 Eu como Administrador da Secretaria Executiva desejo ver em tela todas os 
 
 RF8.2 Eu como Administrador da Secretaria Executiva desejo ver os seguintes campos:
 
-**Nome Completo**
-**CPF**
-**E-mail**
-**Perfil de Acesso**
+* Nome Completo
+* CPF
+* E-mail
+* Perfil de Acesso
 
 RF8.3 Após o usuário estar logado, o sistema deve exibir o botão “Secretaria Executiva”.
 
@@ -227,7 +213,6 @@ RF9.2 Eu como Administrador Secretaria Executiva desejo pesquisar um funcionári
 * Nome
 * Sobrenome
 * CPF
-* Matrícula
 * Perfil de acesso
 
 RF9.3 Após o usuário estar logado, o sistema deve exibir o botão “Secretaria Executiva”.
@@ -255,7 +240,6 @@ RF10.2 Eu como Administrador Secretaria Executiva desejo pesquisar um funcionár
 * Nome
 * Sobrenome
 * CPF
-* Matrícula
 * Perfil de acesso
 
 RF10.3 Após o usuário estar logado, o sistema deve exibir o botão “Secretaria Executiva”.
@@ -278,6 +262,7 @@ RF10.10 Se o usuário pesquisado já estiver ativado, deve aparecer a mensagem p
 
 RF11.1 Eu como Secretaria Executiva desejo cadastrar uma deliberação CBH-BS no sistema com os seguintes dados:
 
+* Número da deliberação
 * Ano da deliberação
 * Descrição
 * Cronograma
@@ -287,23 +272,27 @@ RF11.2 Após logar no sistema, o usuário deve ser redirecionado para a página 
 
 RF11.3 Ao clicar em “Cadastrar deliberação”, o usuário será redirecionado para a tela de preenchimento de informações.
 
-RF11.4 O sistema deve permitir inserir no campo Ano da liberação o ano no formato (yyyy), com no mínimo e máximo 4 caracteres, preenchimento obrigatório. 
+RF11.4 O sistema deve validar os campos da seguinte forma:
 
-RF11.5 O sistema deve gerar uma numeração automática conforme a inserção de uma Descrição, vinculado a uma Etapa, sendo a primeira Descrição a Etapa número 1 (um) e crescer em ordem crescente. 
+RF11.4.1 Número da liberação: O sistema deve permitir a inserção somente de números inteiros, com até 6 caracteres, preenchimento obrigatório. 
 
-RF11.6 O sistema deve permitir a inserção da Descrição com um campo texto de até no máximo 300 caracteres, preenchimento obrigatório.
+RF11.4.2 Ano da liberação: O sistema deve permitir inserção no formato ano (yyyy), com no mínimo e máximo 4 caracteres, preenchimento obrigatório. 
 
-RF11.7 O sistema deve permitir a inserção do campo Cronograma no formato data (dd/mm/yyyy) aceitando somente números nesse campo, permitindo mais de uma data para uma Etapa, preenchimento obrigatório.
+RF11.4.3 O sistema deve gerar uma numeração automática conforme a inserção de uma Descrição, vinculado a uma Etapa, sendo a primeira Descrição a Etapa número 1 (um) e crescer em ordem crescente. 
 
-RF11.8 O sistema deve carregar uma lista com os seguintes responsáveis:
+RF11.4.4 Descrição: O sistema deve permitir a inserção de um campo texto de até no máximo 300 caracteres, preenchimento obrigatório.
+
+RF11.4.5 Cronograma: O sistema deve permitir a inserção do campo  no formato data (dd/mm/yyyy) aceitando somente números nesse campo, permitindo mais de uma data para uma Etapa, preenchimento obrigatório.
+
+RF11.5 O sistema deve carregar uma lista com os seguintes responsáveis:
 
 * Secretaria Executiva
 * CT-PG
 * CT-PG / Secretaria Executiva
 
-RF11.9 O usuário deve escolher um valor da lista dos responsáveis, sendo no mínimo um e no máximo um por Descrição, preenchimento obrigatório.
+RF11.6 O usuário deve escolher um valor da lista dos responsáveis, sendo no mínimo um e no máximo um por Descrição, preenchimento obrigatório.
 
-RF11.10 Quando o usuário clicar em Cadastrar Deliberação após inserir todas as informações obrigatórias, o sistema deve exibir a mensagem “Deliberação cadastrada com sucesso”.
+RF11.7 Quando o usuário clicar em Cadastrar Deliberação após inserir todas as informações obrigatórias, o sistema deve exibir a mensagem “Deliberação cadastrada com sucesso”.
 
 **RF12 – Pesquisar deliberação**
 
