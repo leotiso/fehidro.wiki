@@ -72,7 +72,7 @@ RF3.2 O sistema deve permitir as seguintes funções:
 * Pesquisar proposta 
 * Alterar proposta 
 
-**RF4 – Perfil de acesso Avaliador Titular**
+**RF4 – Perfil de acesso Avaliador CT-PG**
 
 RF4.1 Exibir os módulos do sistema de acordo com as permissões atreladas ao perfil de acesso do usuário autenticado.
 
@@ -80,13 +80,6 @@ RF4.2 O sistema deve permitir as seguintes funções:
 
 * Alterar dados cadastrais 
 
-**RF5 – Perfil de acesso Avaliador Suplente**
-
-RF5.1 Exibir os módulos do sistema de acordo com as permissões atreladas ao perfil de acesso do usuário autenticado.
-
-RF5.2 O sistema deve permitir as seguintes funções:
-
-* Alterar dados cadastrais 
 
 **RF5 – Cadastrar funcionário da Secretaria Executiva**
 
@@ -299,6 +292,7 @@ RF11.7 Quando o usuário clicar em Cadastrar Deliberação após inserir todas a
 
 RF12.1 Eu como Secretaria Executiva desejo pesquisar uma deliberação CBH-BS utilizando uma das seguintes informações:
 
+* Número da deliberação
 * Ano da deliberação
 * Responsável
 
@@ -308,13 +302,15 @@ RF12.3 Após o usuário clicar em “Secretaria Executiva” deve exibir no menu
 
 RF12.4 O sistema deve validar os seguintes campos:
 
-RF12.4.1 Ano da deliberação – O usuário deve digitar somente números no formato (YYYY) no mínimo e no máximo 4 caracteres.
+RF12.4.1 Número da deliberação – O usuário deve digitar somente números no máximo 6 caracteres.
 
-RF12.4.2 Responsável - O sistema deve exibir os valores Secretaria Executiva; CT-PG; CT-PG / Secretaria Executiva, em uma lista, o usuário deve selecionar no mínimo um e no máximo um valor.
+RF12.4.2 Ano da deliberação – O usuário deve digitar somente números no formato (YYYY) no mínimo e no máximo 4 caracteres.
+
+RF12.4.3 Responsável - O sistema deve exibir os valores Secretaria Executiva; CT-PG; CT-PG / Secretaria Executiva, em uma lista, o usuário deve selecionar no mínimo um e no máximo um valor.
 
 RF12.5 Nenhum dos campos de filtro deve aceitar valores em branco.
 
-RF12.6 O sistema deve retornar as informações Etapa, Descrição, Cronograma, Responsável de acordo com o filtro selecionado e exibi-las na tela.
+RF12.6 O sistema deve retornar as informações Número da deliberação, Ano da deliberação, Etapa, Descrição, Cronograma, Responsável de acordo com o filtro selecionado e exibi-las na tela.
 
 RF12.7 O sistema deve permitir classificar de A-Z por Etapa.
 
@@ -324,16 +320,18 @@ RF12.8 O sistema deve permitir classificar de Z-A por Etapa.
 
 RF13.1 Eu como Secretaria Executiva desejo alterar uma deliberação CBH-BS de acordo com as novas definições definida em Reunião Plenária ou se por um lapso eu escrever algo em desacordo com a publicação da deliberação.
 
-RF13.2 Eu Secretaria Executiva desejo pesquisar uma deliberação CBH-BS utilizando a seguinte informação:
+RF13.2 Eu Secretaria Executiva desejo pesquisar uma deliberação CBH-BS utilizando as seguintes informações:
+
+* Número da deliberação
 * Ano da deliberação
 
 RF13.3 Após o usuário estar logado, o sistema deve exibir o botão “Secretaria Executiva”.
 
 RF13.4 Após o usuário clicar em “Secretaria Executiva” deve exibir no menu o botão “Pesquisar deliberação”.
 
-RF13.5 Após retornar a informação de acordo com o filtro da pesquisa, o sistema deve habilitar para alteração os campos Descrição, Cronograma, Responsável.
+RF13.5 Após retornar a informação de acordo com o filtro da pesquisa, e o usuário clicar em uma deliberação, o sistema deve habilitar para alteração os campos Descrição, Cronograma, Responsável.
 
-R13.6 O usuário deve escolher os campos: Descrição, Cronograma, Responsável, e colocar seu novo valor de acordo com os RF11.6, RF11.7, RF11.9.
+R13.6 O usuário deve escolher os campos: Descrição, Cronograma, Responsável, e colocar seu digitar seu novo valor de acordo com as validações do RF11.4.
 
 R13.7 Após o usuário digitar os novos valores para um ou todos os campos habilitados deve clicar em Salvar para efetivar as alterações.
 
@@ -345,6 +343,7 @@ RF14.1 Eu como Secretaria Executiva desejo ver em tela todas as deliberações C
 
 RF14.2 Eu como Secretaria Executiva desejo ver os seguintes campos:
 
+* Número da deliberação
 * Ano da deliberação
 * Descrição
 * Cronograma
@@ -354,7 +353,7 @@ RF14.3 Após o usuário estar logado, o sistema deve exibir o botão “Secretar
 
 RF14.4 Após o usuário clicar em “Secretaria Executiva” deve exibir o botão “Listar todas as liberações”.
 
-RF14.5 O sistema deve carregar na tela uma lista separada por Ano da deliberação com os valores: Ano da deliberação; Descrição; Cronograma; Responsável.
+RF14.5 O sistema deve carregar na tela uma lista separada por Ano da deliberação com os valores: Número da deliberação, Ano da deliberação; Descrição; Cronograma; Responsável.
 
 RF14.6 O sistema deve permitir classificar de A-Z por Ano da Deliberação.
 
@@ -389,7 +388,7 @@ RF15.4.4 Data de nascimento: Campo no formato dd/mm/yyyy com exibição de másc
 
 RF15.4.5 Telefone Celular: Campo somente números com tamanho de 11 caracteres, com formatação de máscara (XX) XXXXX-XXXX, exigir preenchimento obrigatório.
 
-RF15.4.6 Perfil de acesso: Exibir para o usuário em forma de lista as duas opções: Avaliador Titular; Avaliador Suplente, exigir preenchimento obrigatório de no mínimo e no máximo um perfil.
+RF15.4.6 Perfil de acesso: Exibir para o usuário em forma de lista as opções: Avaliador Titular; Avaliador Suplente; Avaliador Externo, exigir preenchimento obrigatório de no mínimo e no máximo um perfil.
 
 RF15.4.7 E-mail: Campo com letras e números, verificação para saber se o e-mail digitado está  no padrão correto, exigir preenchimento obrigatório.
 
@@ -424,7 +423,7 @@ RF16.4.2 Sobrenome - O usuário deve digitar no máximo 255 caracteres e somente
 
 RF16.4.3 CPF – O usuário deve digitar apenas números e o sistema deve exibir a máscara para CPF.
 
-RF16.4.4 Perfil de Acesso - O sistema deve exibir os valores Avaliador Titular; Avaliador Suplente, em uma lista, o usuário deve selecionar no mínimo e no máximo um valor. 
+RF16.4.4 Perfil de Acesso - O sistema deve exibir os valores Avaliador Titular; Avaliador Suplente; Avaliador Exteno em uma lista, o usuário deve selecionar no mínimo e no máximo um valor. 
 
 RF16.5 Nenhum dos campos de filtro deve aceitar valores em branco.
 
@@ -464,7 +463,6 @@ RF18.2 Eu como Secretaria Executiva desejo pesquisar um avaliador utilizando uma
 * Nome
 * Sobrenome
 * CPF
-* Matrícula
 * Perfil de acesso
 
 RF18.3 Após o usuário estar logado, o sistema deve exibir o botão “Avaliador CT-PG”.
@@ -473,7 +471,7 @@ RF18.4 Após o usuário clicar em “Avaliador CT-PG” deve exibir no menu o bo
 
 RF18.5 Após retornar a informação de acordo com o filtro da pesquisa, o sistema deve habilitar o campo Perfil de Acesso do usuário pesquisado.
 
-RF18.6 O sistema deve exibir os perfis Avaliador Titular e Avaliador Suplente e carregá-los em uma lista.
+RF18.6 O sistema deve exibir os perfis Avaliador Titular, Avaliador Suplente e Avaliador Externo e carregá-los em uma lista.
 
 R18.7 O usuário deve escolher um perfil diferente do que o avaliador está atrelado.
 
