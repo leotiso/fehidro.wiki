@@ -777,7 +777,7 @@ RF24.9.5 Ação: Campo de texto com limite máximo de 1.000 caracteres, preenchi
 
 RF24.9.6 Área de abrangência: Campo de texto com limite máximo de 30 caracteres, preenchimento obrigatório.
 
-RF24.9.7 Prioridade de execução: Campo de texto com limite máximo de 30 caracteres, preenchimento obrigatório.
+RF24.9.7 Prioridade de execução: Exibir uma lista com todos os PDCs cadastrado, permitindo a inserção de mais de um PDC para um subPDC, preenchimento obrigatório.
 
 RF24.9.8 Executor da ação (segmento): Campo de texto com limite máximo de 30 caracteres, preenchimento obrigatório.
 
@@ -876,6 +876,7 @@ RF27.1 Eu como Secretaria Executiva desejo cadastrar uma proposta no sistema com
 * Cronograma Físico Financeiro
 * Planilha de Orçamento
 * Ficha Resumo
+* SubPDC
 
 RF27.2 Após logar no sistema, o usuário deve ser redirecionado para a página inicial do Sistema e ao clicar em “Secretaria Executiva” o sistema deve exibir no menu o botão “Cadastrar proposta”.
 
@@ -905,6 +906,8 @@ RF27.4.6 Cronograma Físico Financeiro: Campo upload, aceitando apenas extensão
 RF27.4.7 Planilha de Orçamento: Campo upload, aceitando apenas extensão XLS, preenchimento obrigatório.
 
 RF27.4.8 Ficha resumo: Campo upload, aceitando apenas extensão XLS, preenchimento obrigatório.
+
+RF27.4.9 Subpdc: Campo que carrega uma lista com todos os subPDCs cadastrados no sistema, preenchimento obrigatório de no mínimo e no máximo um valor.
 
 RF27.5 Quando o usuário clicar em Cadastrar após inserir todas as informações obrigatórias, o sistema deve exibir a mensagem “Cadastro de proposta efetuado com sucesso”.
 
