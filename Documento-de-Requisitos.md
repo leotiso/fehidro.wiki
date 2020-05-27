@@ -580,6 +580,10 @@ Estrutura da proposta
 
 1.b Introdução
 
+RF21.7.4 Após o usuário informar o nome do subcritério, deve selecionar quais os tipos de propostas que serão avaliados para aquele subcritério.
+
+RF21.7.4.1 O sistema deve exibir um campo checkbox com os seguintes valores: Estudos; Projetos; Serviços; Obras.
+
 RF21.8 Após o usuário digitar o subcritério, o sistema deve perguntar ao usuário se o subcritério gera desclassificação automática.
 
 RF21.8.1 O Campo de pergunta “Este subcritério gera desclassificação automática?”  deve ser uma Caixa de Seleção com os valores SIM ou NÃO.
@@ -588,29 +592,39 @@ RF218.2 É obrigatório o preenchimento de no mínimo e no máximo um valor.
 
 RF21.8.3 O campo de pergunta do RF21.8.1 será utilizado para filtrar e avaliar os Critérios de pontuação das propostas.
 
-RF21.9 Após o usuário selecionar Campo de pergunta “Este subcritério gera desclassificação automática?” , o sistema deve perguntar ao usuário se o subcritério será avaliado pela Secretaria Executiva ou pelos membros da CT-PG.
+RF21.9 O usuário deve clicar em “Salvar Subcritério” para guardar as informações.
 
-RF21.9.1 O Campo de pergunta “Quem irá avaliar este subcritério?”  deve ser uma Caixa de Seleção com os valores Secretaria Executiva ou CT-PG.
+RF21.9.1 Após o usuário clicar em “Salvar Subcritério” será redirecionado para a tela de listagem de Exibição dos critérios de avaliação por nível.
 
-RF21.9.2 É obrigatório o preenchimento de no mínimo e no máximo um valor.
+RF21.9.2 O subcritério cadastrado deve ser inserido em uma lista.
 
-RF21.9.3 O campo de pergunta do RF21.9.1 será utilizado para filtrar e avaliar os Critérios de pontuação das propostas.
+RF21.9.3 Se o usuário não quiser Inserir um novo Subcritério, deve clicar no botão “Cancelar”, será redirecionado para a tela de listagem de Exibição dos critérios de avaliação por nível.
 
-RF21.10 O usuário deve clicar em “Salvar Subcritério” para guardar as informações.
-
-RF21.10.1 Após o usuário clicar em “Salvar Subcritério” será redirecionado para a tela de listagem de Exibição dos critérios de avaliação por nível.
-
-RF21.10.2 O subcritério cadastrado deve ser inserido em uma lista.
-
-RF21.10.3 Se o usuário não quiser Inserir um novo Subcritério, deve clicar no botão “Cancelar”, será redirecionado para a tela de listagem de Exibição dos critérios de avaliação por nível.
-
-RF21.11 Após o usuário cadastrar um subcritério, ele deve cadastrar o Título da Pontuação e o Valor da Pontuação.
+RF21.10 Após o usuário cadastrar um subcritério, ele deve cadastrar o Título da Pontuação e o Valor da Pontuação.
  
-RF21.12 O sistema deve perguntar ao usuário  se ele deseja cadastrar a pontuação para um Critério ou para um Subcritério.
+RF21.11 O sistema deve perguntar ao usuário  se ele deseja cadastrar a pontuação para um Critério ou para um Subcritério.
 
-RF21.13 Caso o usuário escolha um Critério deve clicar em um dos Critérios listados.
+RF21.12 Caso o usuário escolha um Critério deve clicar em um dos Critérios listados.
 
-RF21.13.1 Após clicar no valor da lista escolhendo o Critério, deve ser habilitado o campo Título da Pontuação para digitar o texto.
+RF21.12.1 Após clicar no valor da lista escolhendo o Critério, deve ser habilitado o campo Título da Pontuação para digitar o texto.
+
+RF21.12.2 Após o usuário informar o Título da Pontuação, deve habilitar o campo Valor da Pontuação.
+
+RF21.12.3 Após o usuário digitar o valor da Pontuação, deve clicar em “Salvar pontuação” para guardar as informações.
+
+RF21.12.4 Se o usuário não quiser Inserir o Título da Pontuação e o seu Valor, deve clicar no botão “Cancelar”, sendo redirecionado para a tela de listagem de Exibição dos critérios de avaliação por nível.
+
+RF21.12.5 Após o usuário clicar em “Salvar pontuação” o sistema deve perguntar ao usuário se ele deseja cadastrar mais uma pontuação para o critério ou se deseja voltar para a página de Exibição dos critérios de avaliação por nível.
+
+RF21.12.5.1 Se o usuário clicar em “Cadastrar pontuação” o sistema já deve deixar selecionado o critério ao qual o usuário tinha escolhido e recomeçar o fluxo de acordo com o RF21.13.1
+
+RF21.12.5.2 Se o usuário clicar que deseja voltar para a página de Exibição dos critérios de avaliação por nível, será redirecionado para a página selecionada.
+
+RF21.12.6 A pontuação cadastrada deve ser inserida em uma lista.
+
+RF21.13 Caso o usuário escolha um Subcritério deve clicar em um dos Critérios listados, e depois em algum dos subcritérios listados.
+
+RF21.13.1 Após clicar no valor da lista escolhendo o Critério, e ter clicado em um Subcritério, deve ser habilitado o campo Título da Pontuação para digitar o texto.
 
 RF21.13.2 Após o usuário informar o Título da Pontuação, deve habilitar o campo Valor da Pontuação.
 
@@ -618,41 +632,23 @@ RF21.13.3 Após o usuário digitar o valor da Pontuação, deve clicar em “Sal
 
 RF21.13.4 Se o usuário não quiser Inserir o Título da Pontuação e o seu Valor, deve clicar no botão “Cancelar”, sendo redirecionado para a tela de listagem de Exibição dos critérios de avaliação por nível.
 
-RF21.13.5 Após o usuário clicar em “Salvar pontuação” o sistema deve perguntar ao usuário se ele deseja cadastrar mais uma pontuação para o critério ou se deseja voltar para a página de Exibição dos critérios de avaliação por nível.
+RF21.13.5 Após o usuário clicar em “Salvar pontuação” o sistema deve perguntar ao usuário se ele deseja cadastrar mais uma pontuação para o subcritério ou se deseja voltar para a página de Exibição dos critérios de avaliação por nível.
 
-RF21.13.5.1 Se o usuário clicar em “Cadastrar pontuação” o sistema já deve deixar selecionado o critério ao qual o usuário tinha escolhido e recomeçar o fluxo de acordo com o RF21.13.1
+RF21.13.5.1 Se o usuário clicar em “Cadastrar pontuação” o sistema já deve deixar selecionado o subcritério ao qual o usuário tinha escolhido e recomeçar o fluxo de acordo com o RF21.14.1
 
 RF21.13.5.2 Se o usuário clicar que deseja voltar para a página de Exibição dos critérios de avaliação por nível, será redirecionado para a página selecionada.
 
 RF21.13.6 A pontuação cadastrada deve ser inserida em uma lista.
 
-RF21.14 Caso o usuário escolha um Subcritério deve clicar em um dos Critérios listados, e depois em algum dos subcritérios listados.
+RF21.14 O sistema deve validar os campos da seguinte forma:
 
-RF21.14.1 Após clicar no valor da lista escolhendo o Critério, e ter clicado em um Subcritério, deve ser habilitado o campo Título da Pontuação para digitar o texto.
+RF21.14.1. Nome do Critério: Campo somente letras com limite máximo de 60 caracteres, preenchimento obrigatório.
 
-RF21.14.2 Após o usuário informar o Título da Pontuação, deve habilitar o campo Valor da Pontuação.
+RF21.14.2 Nome do subcritério: Campo somente letras com limite máximo de 100 caracteres, preenchimento obrigatório.
 
-RF21.14.3 Após o usuário digitar o valor da Pontuação, deve clicar em “Salvar pontuação” para guardar as informações.
+RF21.14.3 Título da pontuação: Campo somente letras com limite máximo de 100 caracteres, preenchimento obrigatório.
 
-RF21.4.4 Se o usuário não quiser Inserir o Título da Pontuação e o seu Valor, deve clicar no botão “Cancelar”, sendo redirecionado para a tela de listagem de Exibição dos critérios de avaliação por nível.
-
-RF21.14.5 Após o usuário clicar em “Salvar pontuação” o sistema deve perguntar ao usuário se ele deseja cadastrar mais uma pontuação para o subcritério ou se deseja voltar para a página de Exibição dos critérios de avaliação por nível.
-
-RF21.14.5.1 Se o usuário clicar em “Cadastrar pontuação” o sistema já deve deixar selecionado o subcritério ao qual o usuário tinha escolhido e recomeçar o fluxo de acordo com o RF21.14.1
-
-RF21.14.5.2 Se o usuário clicar que deseja voltar para a página de Exibição dos critérios de avaliação por nível, será redirecionado para a página selecionada.
-
-RF21.14.6 A pontuação cadastrada deve ser inserida em uma lista.
-
-RF21.15 O sistema deve validar os campos da seguinte forma:
-
-RF21.15.1. Nome do Critério: Campo somente letras com limite máximo de 60 caracteres, preenchimento obrigatório.
-
-RF21.15.2 Nome do subcritério: Campo somente letras com limite máximo de 100 caracteres, preenchimento obrigatório.
-
-RF21.15.3 Título da pontuação: Campo somente letras com limite máximo de 100 caracteres, preenchimento obrigatório.
-
-RF21.15.4 Valor da pontuação: Campo somente números com até 3 caracteres, com valores maior ou igual a ZERO, preenchimento obrigatório.
+RF21.14.4 Valor da pontuação: Campo somente números com até 3 caracteres, com valores maior ou igual a ZERO, preenchimento obrigatório.
 
 **RF22 – Consultar critério de avaliação por nível**
 
@@ -796,6 +792,7 @@ RF24.9.11 Fonte: Campo de texto com limite máximo de 30 caracteres, preenchimen
 RF24.10 O usuário deve clicar em “Salvar subPDC” para guardar as informações.
 
 RF24.10.1 Após o usuário clicar em “Salvar subPDC” será redirecionado para a tela de listagem de Exibição dos PDCs.
+
 RF24.11 Os subPDCs devem ser sempre inseridos ao final da lista de PDC.
 
 RF24.12 Se o usuário não quiser Inserir um novo subPDC, deve clicar no botão “Cancelar”, será redirecionado para a tela de listagem de Exibição dos PDC’s.
@@ -881,6 +878,7 @@ RF27.1 Eu como Secretaria Executiva desejo cadastrar uma proposta no sistema com
 * Planilha de Orçamento
 * Ficha Resumo
 * SubPDC
+* Tipo de proposta
 
 RF27.2 Após logar no sistema, o usuário deve ser redirecionado para a página inicial do Sistema e ao clicar em “Secretaria Executiva” o sistema deve exibir no menu o botão “Cadastrar proposta”.
 
@@ -901,6 +899,8 @@ RF27.4.5 Planilha de Orçamento: Campo upload, aceitando apenas extensão XLS, p
 RF27.4.6 Ficha resumo: Campo upload, aceitando apenas extensão XLS, preenchimento obrigatório.
 
 RF27.4.7 Subpdc: Campo que carrega uma lista com todos os subPDCs cadastrados no sistema, preenchimento obrigatório de no mínimo e no máximo um valor.
+
+RF21.4.8 Tipo de proposta: O sistema deve exibir um campo checkbox com os seguintes valores: Estudos; Projetos; Serviços; Obras, preenchimento obrigatório de no mínimo um valor.
 
 RF27.5 Quando o usuário clicar em Cadastrar após inserir todas as informações obrigatórias, o sistema deve exibir a mensagem “Cadastro de proposta efetuado com sucesso”.
 
@@ -1043,6 +1043,8 @@ RFN06. O sistema deve garantir a integridade das informações.
 RNF07. O sistema de validar seus respectivos acessos para que cada usuário só veja informações ao qual ele é escalado.
 
 RNF08. O sistema deve no máximo demorar até 3 minutos para enviar o login/senha por e-mail para os usuários.
+
+RNF09. A senha deve ser gravada criptografada no Banco de Dados no padrão hash.
 
 
 
