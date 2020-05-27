@@ -374,7 +374,6 @@ RF15.1 Eu como Secretaria Executiva desejo cadastrar um avaliador CT-PG no siste
 * Telefone Celular
 * Perfil de acesso
 * Nome da Instituição
-* Tipo da instituição
 * E-mail
 * Data do início do mandato
 
@@ -397,8 +396,6 @@ RF15.4.5 Telefone Celular: Campo somente números com tamanho de 11 caracteres, 
 RF15.4.6 Perfil de acesso: Exibir para o usuário em forma de lista as opções: Avaliador Titular; Avaliador Suplente; Avaliador Externo, exigir preenchimento obrigatório de no mínimo e no máximo um perfil.
 
 RF15.4.7 Nome da instituição: Exibir para o usuário em forma de lista todos os nomes de instituições cadastrados no sistema, exigir preenchimento obrigatório de no mínimo e no máximo um nome.
-
-RF15.4.8 Tipo da instituição: Exibir para o usuário em forma de lista  todos os tipos de instituições cadastrados no sistema (RF 31.4.2), exigir preenchimento obrigatório de no mínimo e no máximo um tipo de instituição.
 
 RF15.4.8 E-mail: Campo com letras e números, verificação para saber se o e-mail digitado está  no padrão correto, exigir preenchimento obrigatório.
 
@@ -878,7 +875,6 @@ RF26.14 Se o usuário não quiser alterar, deve clicar no botão Cancelar e a al
 RF27.1 Eu como Secretaria Executiva desejo cadastrar uma proposta no sistema com os seguintes dados:
 
 * Nome da instituição
-* Tipo da instituição
 * Nome do Projeto
 * Termo de Referência
 * Cronograma Físico Financeiro
@@ -894,19 +890,17 @@ RF27.4 O sistema deve validar os campos da seguinte forma:
 
 RF27.4.1 Nome da instituição: Exibir para o usuário em forma de lista todos os nomes de instituições cadastrados no sistema, exigir preenchimento obrigatório de no mínimo e no máximo um nome de instituição.
 
-RF27.4.2 Tipo da instituição: Exibir para o usuário em forma de lista  todos os tipos de instituições cadastrados no sistema (RF 31.4.2), exigir preenchimento obrigatório de no mínimo e no máximo um tipo de instituição.
+R27.4.2 Nome do Projeto: Campo somente letras com limite máximo de 100 caracteres, preenchimento obrigatório.
 
-R27.4.3 Nome do Projeto: Campo somente letras com limite máximo de 100 caracteres, preenchimento obrigatório.
+RF27.4.3 Termo de Referência: Campo upload, aceitando apenas extensão PDF, preenchimento obrigatório.
 
-RF27.4.4 Termo de Referência: Campo upload, aceitando apenas extensão PDF, preenchimento obrigatório.
+RF27.4.4 Cronograma Físico Financeiro: Campo upload, aceitando apenas extensão XLS, preenchimento obrigatório.
 
-RF27.4.5 Cronograma Físico Financeiro: Campo upload, aceitando apenas extensão XLS, preenchimento obrigatório.
+RF27.4.5 Planilha de Orçamento: Campo upload, aceitando apenas extensão XLS, preenchimento obrigatório.
 
-RF27.4.6 Planilha de Orçamento: Campo upload, aceitando apenas extensão XLS, preenchimento obrigatório.
+RF27.4.6 Ficha resumo: Campo upload, aceitando apenas extensão XLS, preenchimento obrigatório.
 
-RF27.4.7 Ficha resumo: Campo upload, aceitando apenas extensão XLS, preenchimento obrigatório.
-
-RF27.4.8 Subpdc: Campo que carrega uma lista com todos os subPDCs cadastrados no sistema, preenchimento obrigatório de no mínimo e no máximo um valor.
+RF27.4.7 Subpdc: Campo que carrega uma lista com todos os subPDCs cadastrados no sistema, preenchimento obrigatório de no mínimo e no máximo um valor.
 
 RF27.5 Quando o usuário clicar em Cadastrar após inserir todas as informações obrigatórias, o sistema deve exibir a mensagem “Cadastro de proposta efetuado com sucesso”.
 
@@ -922,28 +916,25 @@ RF28.3 Ao clicar em “Consultar propostas” o usuário será redirecionado par
 
 RF28.4 O sistema deve listar todas as propostas cadastradas no sistema.
 
-RF28.5 Para o usuário visualizar uma proposta, ele deve clicar em uma Proposta que será agrupada por CNPJ.
+RF28.5 Para o usuário visualizar uma proposta, ele deve clicar em uma Proposta que será agrupada por nome da Instituição.
 
-RF28.5.1 Ao selecionar um CNPJ deve ser carregada uma sublista com as informações dos campos do RF27.1.
+RF28.5.1 Ao selecionar uma Instituição deve ser carregada uma sublista com as informações dos campos do RF27.1.
 
 RF28.5.2 Para os campos upload de PDF e XLS deve ser exibido o nome do arquivo, e ao o usuário clicar ele deve ser baixado pelo navegador.
 
 RF28.6 Na tela de Exibição das propostas, deve ser um exibido o botão “Pesquisar proposta”.
 
-RF28.7 O sistema deve permitir a busca de proposta pelos campos:
+RF28.7 O sistema deve permitir a busca de proposta pelo campo:
 
-* CNPJ
-* Tipo de proponente 
+* Nome da instituição 
 
-RF28.8 O sistema deve validar os seguintes campos:
+RF28.8 O sistema deve validar o seguinte campo:
 
-RF28.8.1 CNPJ: Campo somente números.
+RF28.8.1 Nome da instituição: Exibir em forma de lista todos as instituições cadastradas no sistema.
 
-RF28.8.2 Tipo de proponente: Exibir uma lista com os valores definidos no RF27.4.4, sendo no mínimo e no máximo um valor da lista.
+RF28.9 O campo de filtro não pode aceitar valores em branco.
 
-RF28.9 Nenhum dos campos de filtro deve aceitar valores em branco.
-
-RF28.10 Após o usuário digitar o valor em um dos campos do RF28.7,  e clicar em “Filtrar” o sistema deve retornar os valores do R727.1.
+RF28.10 Após o usuário digitar o valor do campo do RF28.7,  e clicar em “Filtrar” o sistema deve retornar os valores do R727.1.
 
 RF28.11 O sistema deve exibir o botão “Limpar filtro” para retornar à exibição de todas as propostas.
 
@@ -961,22 +952,19 @@ RF29.5 O usuário deve selecionar uma proposta para ser alterada.
 
 RF29.6 Após o usuário selecionar uma proposta, os campos: Nome do Proponente, CNPJ, Nome do Projeto, Tipo de proponente, Termo de Referência, Cronograma Físico Financeiro, Planilha de Orçamento, Ficha Resumo devem ser habilitados para digitar ou anexar informações e arquivos.
 
-RF29.7 O sistema deve permitir a alteração de uma proposta através do campo de uma busca pelos campos:
+RF29.7 O sistema deve permitir a alteração de uma proposta através do campo:
 
-* CNPJ
-* Tipo de proponente 
+* Nome da instituição
 
-RF29.8 O sistema deve validar os seguintes campos:
+RF29.8 O sistema deve validar o seguinte campo:
 
-RF29.8.1 CNPJ: Campo somente números.
+RF29.8.1 Nome da instituição: Exibir em forma de lista todos as instituições cadastradas no sistema.
 
-RF29.8.2 Tipo de proponente: Exibir uma lista com os valores definidos no RF27.4.4, sendo no mínimo e no máximo um valor da lista.
-
-RF29.9 Nenhum dos campos de filtro deve aceitar valores em branco.
+RF29.9 O campo de filtro não pode aceitar valores em branco.
 
 RF29.10 Após o usuário digitar um valor no Campo de busca da Proposta, o sistema deve retornar o valor específico digitado.
 
-RF29.11 Após o sistema retornar o valor filtrado,  o usuário deve clicar em “Editar Proposta” e  deve ser habilitado os campos: Nome do Proponente, CNPJ, Nome do Projeto, Tipo de proponente, Termo de Referência, Cronograma Físico Financeiro, Planilha de Orçamento, Ficha Resumo, para digitar ou anexar seus novos valores.
+RF29.11 Após o sistema retornar o valor filtrado,  o usuário deve clicar em “Editar Proposta” e  deve ser habilitado os campos: Nome da instituição, Nome do Projeto, Termo de Referência, Cronograma Físico Financeira, Planilha de Orçamento, Ficha Resumo, SubPDC, para digitar ou anexar seus novos valores.
 
 R29.12 Após o usuário digitar ou anexar os novos valores ele deve clicar em Salvar para efetivar as alterações.
 
