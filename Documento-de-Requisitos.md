@@ -43,6 +43,9 @@ RF2.2 O sistema deve permitir as seguintes funções:
 * Cadastrar proposta 
 * Pesquisar proposta 
 * Alterar proposta
+* Cadastrar instituição
+* Alterar instituição
+* Pesquisar instituição
  
 **RF3 – Perfil de acesso Secretaria(o) Executiva(o)**
 
@@ -69,6 +72,9 @@ RF3.2 O sistema deve permitir as seguintes funções:
 * Cadastrar proposta 
 * Pesquisar proposta 
 * Alterar proposta 
+* Cadastrar instituição
+* Alterar instituição
+* Pesquisar instituição
 
 **RF4 – Perfil de acesso Avaliador CT-PG**
 
@@ -367,7 +373,8 @@ RF15.1 Eu como Secretaria Executiva desejo cadastrar um avaliador CT-PG no siste
 * Data de nascimento
 * Telefone Celular
 * Perfil de acesso
-* Instituição
+* Nome da Instituição
+* Tipo da instituição
 * E-mail
 * Data do início do mandato
 
@@ -389,7 +396,9 @@ RF15.4.5 Telefone Celular: Campo somente números com tamanho de 11 caracteres, 
 
 RF15.4.6 Perfil de acesso: Exibir para o usuário em forma de lista as opções: Avaliador Titular; Avaliador Suplente; Avaliador Externo, exigir preenchimento obrigatório de no mínimo e no máximo um perfil.
 
-RF15.4.7 Instituição: Exibir para o usuário em forma de lista as opções: Sociedade Civil, Municipal, Estadual, exigir preenchimento obrigatório de no mínimo e no máximo um perfil.
+RF15.4.7 Nome da instituição: Exibir para o usuário em forma de lista todos os nomes de instituições cadastrados no sistema, exigir preenchimento obrigatório de no mínimo e no máximo um nome.
+
+RF15.4.8 Tipo da instituição: Exibir para o usuário em forma de lista  todos os tipos de instituições cadastrados no sistema (RF 31.4.2), exigir preenchimento obrigatório de no mínimo e no máximo um tipo de instituição.
 
 RF15.4.8 E-mail: Campo com letras e números, verificação para saber se o e-mail digitado está  no padrão correto, exigir preenchimento obrigatório.
 
@@ -868,10 +877,9 @@ RF26.14 Se o usuário não quiser alterar, deve clicar no botão Cancelar e a al
 
 RF27.1 Eu como Secretaria Executiva desejo cadastrar uma proposta no sistema com os seguintes dados:
 
-* Nome do Proponente
-* CNPJ
+* Nome da instituição
+* Tipo da instituição
 * Nome do Projeto
-* Tipo de proponente
 * Termo de Referência
 * Cronograma Físico Financeiro
 * Planilha de Orçamento
@@ -884,30 +892,21 @@ RF27.3 Ao clicar em “Cadastrar proposta”, o usuário será redirecionado par
 
 RF27.4 O sistema deve validar os campos da seguinte forma:
 
-RF27.4.1. Nome do Proponente: Campo somente letras com limite máximo de 100 caracteres, preenchimento obrigatório.
+RF27.4.1 Nome da instituição: Exibir para o usuário em forma de lista todos os nomes de instituições cadastrados no sistema, exigir preenchimento obrigatório de no mínimo e no máximo um nome de instituição.
 
-R27.4.2 CNPJ: Campo somente números, com validação e exibição de máscara para CNPJ, preenchimento obrigatório.
+RF27.4.2 Tipo da instituição: Exibir para o usuário em forma de lista  todos os tipos de instituições cadastrados no sistema (RF 31.4.2), exigir preenchimento obrigatório de no mínimo e no máximo um tipo de instituição.
 
 R27.4.3 Nome do Projeto: Campo somente letras com limite máximo de 100 caracteres, preenchimento obrigatório.
 
-RF27.4.4 Tipo de proponente: Exibir para o usuário em forma de lista os valores: 
+RF27.4.4 Termo de Referência: Campo upload, aceitando apenas extensão PDF, preenchimento obrigatório.
 
-* Municípios e entidades municipais
-* Órgãos e entidades estaduais
-* Entidades da sociedade civil sem finalidades lucrativas
-* Usuários de recursos hídricos com finalidades lucrativas
+RF27.4.5 Cronograma Físico Financeiro: Campo upload, aceitando apenas extensão XLS, preenchimento obrigatório.
 
-RF27.4.4.1 O sistema deve exigir preenchimento obrigatório de no mínimo um e no máximo um tipo de proponente.
+RF27.4.6 Planilha de Orçamento: Campo upload, aceitando apenas extensão XLS, preenchimento obrigatório.
 
-RF27.4.5 Termo de Referência: Campo upload, aceitando apenas extensão PDF, preenchimento obrigatório.
+RF27.4.7 Ficha resumo: Campo upload, aceitando apenas extensão XLS, preenchimento obrigatório.
 
-RF27.4.6 Cronograma Físico Financeiro: Campo upload, aceitando apenas extensão XLS, preenchimento obrigatório.
-
-RF27.4.7 Planilha de Orçamento: Campo upload, aceitando apenas extensão XLS, preenchimento obrigatório.
-
-RF27.4.8 Ficha resumo: Campo upload, aceitando apenas extensão XLS, preenchimento obrigatório.
-
-RF27.4.9 Subpdc: Campo que carrega uma lista com todos os subPDCs cadastrados no sistema, preenchimento obrigatório de no mínimo e no máximo um valor.
+RF27.4.8 Subpdc: Campo que carrega uma lista com todos os subPDCs cadastrados no sistema, preenchimento obrigatório de no mínimo e no máximo um valor.
 
 RF27.5 Quando o usuário clicar em Cadastrar após inserir todas as informações obrigatórias, o sistema deve exibir a mensagem “Cadastro de proposta efetuado com sucesso”.
 
@@ -1010,6 +1009,34 @@ RF30.5.6 E-mail: Campo com letras e números, verificação para saber se o e-ma
 R30.7 Após o usuário digitar os novos valores ele deve clicar em Salvar para efetivar as alterações.
 
 RF30.18 Se o usuário não quiser alterar, deve clicar no botão Cancelar e a alteração não será feita, sendo redirecionado para a página anterior.
+
+**RF31 – Cadastrar instituição**
+
+RF31.1 Eu como Secretaria Executiva desejo cadastrar uma Instituição no sistema com os seguintes dados:
+
+* Nome da instituição
+* Tipo de instituição
+
+RF31.2 Após logar no sistema, o usuário deve ser redirecionado para a página inicial do Sistema e ao clicar em “Secretaria Executiva” o sistema deve exibir no menu o botão “Cadastrar instituição”.
+
+RF31.3 Ao clicar em “Cadastrar instituição”, o usuário será redirecionado para a tela de preenchimento de informações.
+
+RF31.4 O sistema deve validar os campos da seguinte forma:
+
+RF31.4.1. Nome da instituição: Campo texto com limite máximo de 200 caracteres, preenchimento obrigatório.
+
+RF31.4.2 Tipo de instituição: Exibir para o usuário em forma de lista os valores: 
+
+* Municípios e entidades municipais
+* Órgãos e entidades estaduais
+* Entidades da sociedade civil sem finalidades lucrativas
+* Usuários de recursos hídricos com finalidades lucrativas
+
+RF31.4.2.1 O sistema deve exigir preenchimento obrigatório de no mínimo um e no máximo um tipo de instituição.
+
+RF31.5 Quando o usuário clicar em Cadastrar após inserir todas as informações obrigatórias, o sistema deve exibir a mensagem “Cadastro de instituição efetuada com sucesso”.
+
+RF31.6 Se o usuário não quiser cadastrar, deve clicar no botão Cancelar e o cadastro não será efetuado, sendo redirecionado para a página anterior.
  
 # **Requisitos Não Funcionais**
 
