@@ -45,7 +45,7 @@ RF2.2 O sistema deve permitir as seguintes funções:
 * Alterar proposta
 * Cadastrar instituição
 * Alterar instituição
-* Pesquisar instituição
+* Consultar instituição
  
 **RF3 – Perfil de acesso Secretaria(o) Executiva(o)**
 
@@ -74,7 +74,7 @@ RF3.2 O sistema deve permitir as seguintes funções:
 * Alterar proposta 
 * Cadastrar instituição
 * Alterar instituição
-* Pesquisar instituição
+* Consultar instituição
 
 **RF4 – Perfil de acesso Avaliador CT-PG**
 
@@ -1025,6 +1025,65 @@ RF31.4.2.1 O sistema deve exigir preenchimento obrigatório de no mínimo um e n
 RF31.5 Quando o usuário clicar em Cadastrar após inserir todas as informações obrigatórias, o sistema deve exibir a mensagem “Cadastro de instituição efetuada com sucesso”.
 
 RF31.6 Se o usuário não quiser cadastrar, deve clicar no botão Cancelar e o cadastro não será efetuado, sendo redirecionado para a página anterior.
+
+**RF32 – Consultar Instituição**
+
+RF32.1 Eu como Secretaria Executiva desejo visualizar todas as instituições cadastradas no sistema.
+
+RF32.2 Após o usuário estar logado, e clicar em “Secretaria Executiva” o sistema deve exibir o botão “Consultar instituições”.
+
+RF32.3 Ao clicar em “Consultar instituições” o usuário será redirecionado para a tela de Exibição das Instituições.
+
+RF32.4 O sistema deve listar todas as instituições cadastradas no sistema.
+
+RF32.5 Na tela de Exibição das instituições, deve ser um exibido o botão “Pesquisar instituição”.
+
+RF32.6 O sistema deve permitir a busca de instituição pelos campos:
+
+* Nome da instituição
+*  Tipo de instituição
+
+RF32.7 O sistema deve validar os seguintes campos:
+
+RF32.7.1 Nome da instituição: Campo texto com limite máximo de 200 caracteres.
+
+RF32.7.2 Tipo de instituição: Exibir em lista todas as instituições cadastradas.
+
+RF32.8 Nenhum dos campos de filtro deve aceitar valores em branco.
+
+RF32.9 Após o usuário digitar o valor em um dos campos do RF32.7,  e clicar em “Filtrar” o sistema deve retornar os valores: Nome da instituição, Tipo de instituição.
+
+RF32.10 O sistema deve exibir o botão “Limpar filtro” para retornar à exibição de todas as instituições.
+
+**RF33 – Alterar instituição**
+
+RF33.1 Eu como Secretaria Executiva desejo alterar uma instituição caso ocorra alguma divergência no cadastro.
+
+RF33.2 Após o usuário estar logado, e clicar em “Secretaria Executiva” o sistema deve exibir o botão “Alterar instituição”.
+
+RF33.3 Ao clicar em “Alterar instituição” o usuário será redirecionado para a tela de Exibição das Instituições.
+
+RF33.4 O sistema deve permitir a alteração de uma instituição através dos campos:
+
+* Nome da instituição
+* Tipo de instituição
+
+RF33.5 O sistema deve validar os seguintes campos:
+
+RF33.5.1 Nome da instituição: Campo texto com limite máximo de 200 caracteres.
+
+RF33.5.2 Tipo de instituição: Exibir em lista todas as instituições cadastradas.
+
+RF33.6 Nenhum dos campos de filtro deve aceitar valores em branco.
+
+RF33.7 Após o usuário digitar um valor no Campo de busca da instituição, o sistema deve retornar o valor específico digitado.
+
+RF33.8 Após o sistema retornar o valor filtrado,  o usuário deve clicar em “Editar instituição” e  deve ser habilitado os campos: Nome da instituição, Tipo de instituição.
+
+R33.9 Após o usuário digitar os novos valores ele deve clicar em Salvar para efetivar as alterações.
+
+RF33.10 Se o usuário não quiser alterar, deve clicar no botão Cancelar e a alteração não será feita, sendo redirecionado para a página anterior.
+
  
 # **Requisitos Não Funcionais**
 
