@@ -123,7 +123,7 @@ RF5.6 Após o usuário se cadastrar o sistema deve enviar o login e senha pelo e
 
 RF5.6.1 Login: utilizar o nome, o ponto e o último sobrenome. Exemplo: usuário.teste
 
-RF5.6.2 – Senha: No mínimo de 10 caracteres. Contendo: Dígitos, letras maiúsculas, letras minúsculas e caracteres especiais.
+RF5.6.2 – Senha: No mínimo e no máximo de 10 caracteres. Contendo: Dígitos, letras maiúsculas, letras minúsculas e caracteres especiais.
 
 **RF6 – Pesquisar funcionário da Secretaria Executiva**
 
@@ -407,7 +407,7 @@ RF15.6 Após o usuário se cadastrar o sistema deve enviar o login e senha pelo 
 
 RF15.6.1 Login: utilizar o nome, o ponto e o último sobrenome. Exemplo: usuário.teste
 
-RF15.6.2 – Senha: No mínimo de 10 caracteres. Contendo: Dígitos, letras maiúsculas, letras minúsculas e caracteres especiais.
+RF15.6.2 – Senha: No mínimo e no máximo de 10 caracteres. Contendo: Dígitos, letras maiúsculas, letras minúsculas e caracteres especiais.
 
 **RF16 – Pesquisar avaliador CT-PG**
 
