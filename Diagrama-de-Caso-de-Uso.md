@@ -1,3 +1,6 @@
+# Versão 4.0
+![](https://github.com/leotiso/fehidro/blob/master/imagesFehidro/Use%20Case.v4.png?raw=true)
+
 # Versão 3.0
 ![](https://github.com/leotiso/fehidro/blob/master/imagesFehidro/Use%20Case.v3.png?raw=true)
 
