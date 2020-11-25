@@ -16,3 +16,14 @@
 ## PDC 
 ### Teste Funcional realizado no processo de cadastro e consulta de um PDC no sistema
 ![](https://github.com/leotiso/fehidro/blob/master/Tests%20F1/Teste%20Funcional%20-%20PDC.png?raw=true)
+
+# Testes em Flutter 
+## Widget 
+### Teste realizado nas Widgets do aplicativo mobile
+![](https://github.com/leotiso/fehidro/blob/master/Tests%20F1/Teste%20Flutter%20-%20Widget%20Login.png?raw=true)
+## Login Preenchido
+### Verifica se os dados de login dentro do aplicativo mobile foram preenchidos
+![](https://github.com/leotiso/fehidro/blob/master/Tests%20F1/Teste%20Flutter%20-%20Login%20Preenchido.png?raw=true)
+## Login Não Preenchido
+### Verifica se os dados de login dentro do aplicativo mobile não foram preenchidos
+![](https://github.com/leotiso/fehidro/blob/master/Tests%20F1/Teste%20Flutter%20-%20Login%20N%C3%A3o%20Preenchido.png?raw=true)
