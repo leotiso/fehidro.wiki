@@ -2,7 +2,7 @@
 
 ## Nomes:
 
-Cesar Augusto - 
+Cesar Augusto - cesar.augusto.oliveira@unisantos.br
 
 Leonardo Perales Santos - leonardo.perales@unisantos.br
 
